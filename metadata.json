@@ -1,0 +1,6 @@
+{
+  "name": "Manipulation AI",
+  "description": "An educational platform for learning manipulation psychology with an interactive AI assistant, 8 core techniques library, and real-world scenario analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
